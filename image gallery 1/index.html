@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <h1 class="title">My Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="fishes">Fishes</button>
+    <button data-filter="flowers">Flowers</button>
+    <button data-filter="birds">Birds</button>
+  </div>
+
+  <!-- Gallery Grid -->
+  <div class="gallery">
+    <div class="gallery-item" data-category="birds"><img src="images/image1.jpeg" alt="Nature 1"></div>
+    <div class="gallery-item" data-category="birds"><img src="images/image2.jpeg" alt="City 1"></div>
+    <div class="gallery-item" data-category="birds"><img src="images/image3.jpeg" alt="Animal 1"></div>
+    <div class="gallery-item" data-category="birds"><img src="images/image4.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="birds"><img src="images/image5.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="birds"><img src="images/image6.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="birds"><img src="images/image7.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="birds"><img src="images/image8.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="birds"><img src="images/image9.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="birds"><img src="images/image10.jpeg" alt="Nature 2"></div>
+
+    <div class="gallery-item" data-category="flowers"><img src="images/image11.jpeg" alt="Nature 1"></div>
+    <div class="gallery-item" data-category="flowers"><img src="images/image12.jpeg" alt="City 1"></div>
+    <div class="gallery-item" data-category="flowers"><img src="images/image13.jpeg" alt="Animal 1"></div>
+    <div class="gallery-item" data-category="flowers"><img src="images/image14.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="flowers"><img src="images/image15.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="flowers"><img src="images/image16.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="flowers"><img src="images/image17.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="flowers"><img src="images/image18.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="flowers"><img src="images/image19.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="flowers"><img src="images/image20.jpeg" alt="Nature 2"></div>
+
+    <div class="gallery-item" data-category="fishes"><img src="images/image21.jpeg" alt="Nature 1"></div>
+    <div class="gallery-item" data-category="fishes"><img src="images/image22.jpeg" alt="City 1"></div>
+    <div class="gallery-item" data-category="fishes"><img src="images/image23.jpeg" alt="Animal 1"></div>
+    <div class="gallery-item" data-category="fishes"><img src="images/image24.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="fishes"><img src="images/image25.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="fishes"><img src="images/image26.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="fishes"><img src="images/image27.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="fishes"><img src="images/image28.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="fishes"><img src="images/image29.jpeg" alt="Nature 2"></div>
+    <div class="gallery-item" data-category="fishes"><img src="images/image30.jpeg" alt="Nature 2"></div>
+    <!-- Add more images -->
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+    <span id="close">&times;</span>
+    <img id="lightbox-img" src="">
+    <div class="nav">
+      <span id="prev">&#10094;</span>
+      <span id="next">&#10095;</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
